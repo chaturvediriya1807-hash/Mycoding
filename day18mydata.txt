@@ -1,0 +1,6 @@
+file = open("day18mydata.txt", "r")
+
+content = file.read()
+
+print(content)
+
