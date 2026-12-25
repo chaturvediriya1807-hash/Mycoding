@@ -1,0 +1,21 @@
+Name: Riya
+Marks: 45
+----------------
+Name: Raj
+Marks: 34
+----------------
+Name: Raj
+Marks: 34
+----------------
+Name: aditya
+Marks: 85
+----------------
+Name: vasu
+Marks: 80
+----------------
+Name: rakesh
+Marks: 67
+----------------
+Name: Rimjhim
+Marks: 44
+----------------
