@@ -1,0 +1,15 @@
+class Person:
+    def __init__(self, name):
+        self.name = name
+
+    def show_name(self):
+        print(self.name)
+
+
+class Student(Person):
+    def __init__(self, name):
+        super().__init__(name)
+
+
+s1 = Student("Riya")
+s1.show_name()
