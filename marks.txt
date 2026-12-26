@@ -1,10 +1,13 @@
-with open ("marks.txt","w")as file :
-     file.writelines([
-                      "Student:Riya\n",
-                      "Python :85\n",
-                      "Java : 80\n",
-                      "SQL :90\n"])
- 
- with open("marks.txt", "r") as file:
-     content = file.readlines()
-      print(content)
+with open("marks.txt", "w") as file:
+    file.writelines([
+        "Student: Riya\n",
+        "Python: 85\n",
+        "Java: 80\n",
+        "SQL: 90\n"
+    ])
+
+with open("marks.txt", "r") as file:
+    content = file.readlines()
+
+    for line in content:
+        print(line.strip())

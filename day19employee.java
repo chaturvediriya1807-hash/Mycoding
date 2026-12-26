@@ -14,7 +14,7 @@ class Employee {
     }
 }
 
-public class employee {
+public class day19employee {
 
     public static void main(String[] args) {
 

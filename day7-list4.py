@@ -4,7 +4,7 @@ second = None
 
 for i in numbers :
    if i>large :
-      large = second
+      second = large
       large = i 
    elif second is None or (i < large and i > second):
     second = i
